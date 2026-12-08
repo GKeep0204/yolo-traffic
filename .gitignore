@@ -1,4 +1,4 @@
-__pycache__/
+﻿__pycache__/
 *.pyc
 .venv/
 venv/
@@ -6,6 +6,7 @@ venv/
 *.mov
 *.avi
 runs/
-output/
+output/*
 .DS_Store
 Thumbs.db
+!output/.gitkeep
